@@ -1,23 +1,17 @@
-# 🟥 IM PMI — Template Kerja Tim
+# IM PMI: Template Kerja Tim
 
-Repo ini digunakan oleh tim Information Management (IM) untuk mengelola tasking, progres kerja, output, dan dokumentasi keputusan selama latihan atau operasi respons bencana.
+Template repo untuk tim Information Management (IM) PMI saat latihan atau operasi respons bencana. Isinya formulir tugas, papan Kanban dengan progress otomatis, struktur folder, dan panduan singkat.
 
-Repo ini dapat dipakai bersama **Microsoft Teams**, **SharePoint**, dan **GitHub Project Kanban**. Teams digunakan untuk komunikasi dan koordinasi. SharePoint digunakan untuk penyimpanan dokumen kerja. GitHub digunakan untuk tasking, pelacakan progres, dan dokumentasi kerja.
+| Aplikasi | Dipakai untuk |
+|---|---|
+| **GitHub** | Membagi tugas, melacak progress, mencatat keputusan |
+| **SharePoint** | Menyimpan dokumen dan data kerja |
+| **Microsoft Teams** | Komunikasi dan koordinasi |
 
----
+> [!WARNING]
+> Jangan simpan data pribadi penyintas atau relawan di repo ini. Simpan di SharePoint, lalu tempel tautannya.
 
-## 🚀 Mulai Pakai
-
-1. Salin repo ini, lalu ganti tautan `#` di tabel Saluran Komunikasi.
-2. Buat papan Kanban dan setel progress otomatis: [panduan](docs/CARA_PAKAI_PROGRESS.md).
-3. Pasang label: [daftar label](docs/LABEL_ISSUE.md).
-4. Buat tugas pertama lewat **Issues → New issue**.
-
-> ⚠️ Jangan simpan data pribadi penyintas atau relawan di repo ini. Simpan di SharePoint, lalu tempel tautannya.
-
----
-
-## 📈 Progress Project Kanban
+## Progress Tim
 
 <!-- PROJECT_PROGRESS:START -->
 ![Progress](https://geps.dev/progress/0)
@@ -25,75 +19,68 @@ Repo ini dapat dipakai bersama **Microsoft Teams**, **SharePoint**, dan **GitHub
 **Progress Kanban:** 0/0 item selesai (0%).
 <!-- PROJECT_PROGRESS:END -->
 
-> Progress dihitung otomatis dari GitHub Project Kanban berdasarkan jumlah item berstatus `Done` dibandingkan total item yang memiliki field `Status`.
+Angka ini diperbarui setiap jam dari GitHub Project setelah [disetel](docs/CARA_PAKAI_PROGRESS.md).
 
----
+## Mulai Pakai
 
-## 📞 Saluran Komunikasi Tim
+1. Klik **Use this template → Create a new repository** di halaman repo ini.
+2. Di repo barumu, ganti tautan `#` pada tabel [Saluran Komunikasi](#saluran-komunikasi).
+3. Buat papan Kanban dan setel progress otomatis dengan [panduan ini](docs/CARA_PAKAI_PROGRESS.md).
+4. Pasang [label issue](docs/LABEL_ISSUE.md). Label tidak ikut tersalin dari template.
+5. Buat tugas pertama lewat **Issues → New issue → Tasking 8-Field**.
+
+## Saluran Komunikasi
 
 | Kanal | Fungsi | Tautan |
 |---|---|---|
-| 💬 Teams | Diskusi formal dan koordinasi | [Buka Teams](#) |
-| 📂 SharePoint | Penyimpanan dokumen kerja | [Buka SharePoint](#) |
-| 🗂️ GitHub Project Kanban | Tasking dan tracking progres | [Buka Project](#) |
-| 📱 WhatsApp | Koordinasi cepat | [Buka WA](#) |
+| Teams | Diskusi formal dan koordinasi | [Buka Teams](#) |
+| SharePoint | Penyimpanan dokumen kerja | [Buka SharePoint](#) |
+| GitHub Project | Papan Kanban tim | [Buka Project](#) |
+| WhatsApp | Koordinasi cepat | [Buka WhatsApp](#) |
 
----
+## Alur Tugas
 
-## 📁 Struktur Folder Kerja
+Satu tugas = satu issue = satu kartu di papan Kanban.
 
 ```text
-├── 00_Admin/
-├── D_Data/
-│   ├── 1_Sekunder/
-│   ├── 2_Prime/
-│   ├── 3_Analisis/
-│   ├── 4_Kobo/
-│   └── Image/
-├── P_Produk/
-│   ├── P1_Laporan/
-│   ├── P2_Peta/
-│   └── P3_Dashboard/
-└── Z_Arsip/
+To Do → In Progress → Review → Done
 ```
 
----
-
-## 🧩 Format Tasking 8-Field
-
-Setiap issue harus memakai format 8-field. Buka **Issues → New issue → Tasking 8-Field**, formulirnya sudah siap diisi:
+Setiap issue memakai format 8-field, dan semua kolomnya wajib diisi:
 
 | Field | Isi |
 |---|---|
 | Apa | Tugas yang harus dikerjakan |
 | Tujuan | Alasan tugas diperlukan |
 | Hasil | Output akhir yang diharapkan |
-| Format | Bentuk output (Excel, PDF, Markdown, Peta, Dashboard, Slide) |
-| Prioritas | Tinggi / Sedang / Rendah |
+| Format | Bentuk output: Excel, PDF, Markdown, Peta, Dashboard, Slide |
+| Prioritas | Tinggi, Sedang, atau Rendah |
 | Deadline | Tanggal dan jam batas pengerjaan |
-| Sumber Data / Referensi | Dataset, dokumen, tautan |
+| Sumber Data / Referensi | Dataset, dokumen, atau tautan |
 | Requester | Pihak yang meminta tugas |
 
----
-
-## ⚙️ Integrasi Progress Otomatis
-
-Blok progress di atas diperbarui setiap jam oleh workflow GitHub Actions, setelah disetel sesuai [panduan ini](docs/CARA_PAKAI_PROGRESS.md).
-
-Workflow menghitung:
+## Struktur Folder
 
 ```text
-Progress = jumlah item Done ÷ total item dengan Status × 100
+├── 00_Admin/            Jadwal, notulen, catatan keputusan
+├── D_Data/
+│   ├── 1_Sekunder/      Data dari pihak lain
+│   ├── 2_Prime/         Data yang dikumpulkan tim sendiri
+│   ├── 3_Analisis/      Data bersih dan hasil olahan
+│   ├── 4_Kobo/          XLSForm dan ekspor KoboToolbox
+│   └── Image/           Foto dan gambar pendukung
+├── P_Produk/
+│   ├── P1_Laporan/      SitRep, 4W, slide
+│   ├── P2_Peta/         Peta dan proyek QGIS
+│   └── P3_Dashboard/    File dashboard
+└── Z_Arsip/             Versi lama
 ```
 
-Status yang dihitung selesai: `Done`, `Selesai`, `Completed`, `Complete`.
+Aturan pakai dan format nama file ada di [panduan struktur folder](docs/STRUKTUR_FOLDER.md).
 
----
+## Panduan
 
-## 📎 Dokumen Pendukung
-
-- [Cara pakai progress](docs/CARA_PAKAI_PROGRESS.md): menyetel papan Kanban dan progress otomatis
-- [Struktur folder](docs/STRUKTUR_FOLDER.md): isi tiap folder dan aturan nama file
-- [Label issue](docs/LABEL_ISSUE.md): label yang disarankan
-- [Template issue 8-field](.github/ISSUE_TEMPLATE/tasking-8-field.yml): formulir tasking
+- [Cara pakai progress otomatis](docs/CARA_PAKAI_PROGRESS.md)
+- [Struktur folder dan nama file](docs/STRUKTUR_FOLDER.md)
+- [Label issue](docs/LABEL_ISSUE.md)
 - [E-learning IM Cell PMI](https://indrautomoputra.github.io/elearning-im/): materi belajar untuk relawan baru
