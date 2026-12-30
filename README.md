@@ -83,4 +83,4 @@ Aturan pakai dan format nama file ada di [panduan struktur folder](docs/STRUKTUR
 - [Cara pakai progress otomatis](docs/CARA_PAKAI_PROGRESS.md)
 - [Struktur folder dan nama file](docs/STRUKTUR_FOLDER.md)
 - [Label issue](docs/LABEL_ISSUE.md)
-- [E-learning IM Cell PMI](https://indrautomoputra.github.io/elearning-im/): materi belajar untuk relawan baru
+- [E-learning IM Cell PMI](https://elearning.im-pmisulsel.site/): materi belajar untuk relawan baru
