@@ -25,7 +25,7 @@ Pakai susunan yang sama di SharePoint dan di repo ini. Dokumen kerja disimpan di
 
 ## Padanan dengan e-learning IM
 
-[Topik 02 e-learning](https://indrautomoputra.github.io/elearning-im/topics/02-setup-orientasi-sistem.html) memakai nama folder yang lebih sederhana:
+[Topik 02 e-learning](https://elearning.im-pmisulsel.site/topics/02-setup-orientasi-sistem.html) memakai nama folder yang lebih sederhana:
 
 | E-learning | Di sini |
 |---|---|
