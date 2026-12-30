@@ -6,6 +6,17 @@ Repo ini dapat dipakai bersama **Microsoft Teams**, **SharePoint**, dan **GitHub
 
 ---
 
+## 🚀 Mulai Pakai
+
+1. Salin repo ini, lalu ganti tautan `#` di tabel Saluran Komunikasi.
+2. Buat papan Kanban dan setel progress otomatis: [panduan](docs/CARA_PAKAI_PROGRESS.md).
+3. Pasang label: [daftar label](docs/LABEL_ISSUE.md).
+4. Buat tugas pertama lewat **Issues → New issue**.
+
+> ⚠️ Jangan simpan data pribadi penyintas atau relawan di repo ini. Simpan di SharePoint, lalu tempel tautannya.
+
+---
+
 ## 📈 Progress Project Kanban
 
 <!-- PROJECT_PROGRESS:START -->
@@ -41,7 +52,7 @@ Repo ini dapat dipakai bersama **Microsoft Teams**, **SharePoint**, dan **GitHub
 │   └── Image/
 ├── P_Produk/
 │   ├── P1_Laporan/
-│   ├── P2 Peta/
+│   ├── P2_Peta/
 │   └── P3_Dashboard/
 └── Z_Arsip/
 ```
@@ -50,7 +61,7 @@ Repo ini dapat dipakai bersama **Microsoft Teams**, **SharePoint**, dan **GitHub
 
 ## 🧩 Format Tasking 8-Field
 
-Setiap issue harus memakai format 8-field:
+Setiap issue harus memakai format 8-field. Buka **Issues → New issue → Tasking 8-Field**, formulirnya sudah siap diisi:
 
 | Field | Isi |
 |---|---|
@@ -67,14 +78,7 @@ Setiap issue harus memakai format 8-field:
 
 ## ⚙️ Integrasi Progress Otomatis
 
-Blok ini akan diperbarui otomatis oleh workflow GitHub Actions:
-
-```markdown
-<!-- PROJECT_PROGRESS:START -->
-![Progress](https://geps.dev/progress/0)
-**Progress Kanban:** 0/0 item selesai (0%).
-<!-- PROJECT_PROGRESS:END -->
-```
+Blok progress di atas diperbarui setiap jam oleh workflow GitHub Actions, setelah disetel sesuai [panduan ini](docs/CARA_PAKAI_PROGRESS.md).
 
 Workflow menghitung:
 
@@ -88,7 +92,8 @@ Status yang dihitung selesai: `Done`, `Selesai`, `Completed`, `Complete`.
 
 ## 📎 Dokumen Pendukung
 
-- `CARA_PAKAI_PROGRESS.md` — Panduan workflow dan README progress
-- `STRUKTUR_FOLDER.md` — Panduan penggunaan folder
-- `LABEL_ISSUE.md` — Rekomendasi label GitHub Issue
-- `tasking-8-field.md` — Template issue GitHub untuk 8-field tasking
+- [Cara pakai progress](docs/CARA_PAKAI_PROGRESS.md): menyetel papan Kanban dan progress otomatis
+- [Struktur folder](docs/STRUKTUR_FOLDER.md): isi tiap folder dan aturan nama file
+- [Label issue](docs/LABEL_ISSUE.md): label yang disarankan
+- [Template issue 8-field](.github/ISSUE_TEMPLATE/tasking-8-field.yml): formulir tasking
+- [E-learning IM Cell PMI](https://indrautomoputra.github.io/elearning-im/): materi belajar untuk relawan baru

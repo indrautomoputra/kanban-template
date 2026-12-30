@@ -1,0 +1,35 @@
+name: Perbarui Progress Kanban
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-progress
+
+jobs:
+  progress:
+    # Dilewati sampai variabel PROJECT_NUMBER diisi (lihat docs/CARA_PAKAI_PROGRESS.md)
+    if: vars.PROJECT_NUMBER != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tes skrip
+        run: python3 scripts/test_update_project_progress.py
+      - name: Hitung progress
+        env:
+          # GITHUB_TOKEN bawaan tidak bisa membaca GitHub Project
+          GH_TOKEN: ${{ secrets.PROJECT_TOKEN }}
+          PROJECT_OWNER: ${{ vars.PROJECT_OWNER || github.repository_owner }}
+          PROJECT_NUMBER: ${{ vars.PROJECT_NUMBER }}
+        run: python3 scripts/update_project_progress.py
+      - name: Simpan README
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Perbarui progress Kanban" README.md
+          git push

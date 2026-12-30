@@ -1,0 +1,83 @@
+name: Tasking 8-Field
+description: Buat tugas baru untuk tim IM
+title: "[Tugas] "
+labels: ["tugas"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Isi semua kolom supaya siapa pun bisa langsung mengerjakan tugas ini.
+        **Jangan tulis data pribadi** (nama, NIK, nomor HP, atau alamat penyintas). Simpan di SharePoint, lalu tempel tautannya di sini.
+  - type: textarea
+    id: apa
+    attributes:
+      label: Apa
+      description: Tugas yang harus dikerjakan
+      placeholder: Perbarui matriks 4W dengan laporan sektor hari ini
+    validations:
+      required: true
+  - type: textarea
+    id: tujuan
+    attributes:
+      label: Tujuan
+      description: Alasan tugas diperlukan
+      placeholder: Bahan rapat koordinasi sore, untuk melihat wilayah yang belum terlayani
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Hasil
+      description: Output akhir yang diharapkan
+      placeholder: Matriks 4W terbaru dan daftar gap per kecamatan
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      description: Bentuk output, boleh lebih dari satu
+      multiple: true
+      options:
+        - Excel
+        - PDF
+        - Markdown
+        - Peta
+        - Dashboard
+        - Slide
+        - Lainnya (tulis di kolom Hasil)
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritas
+    attributes:
+      label: Prioritas
+      options:
+        - Tinggi
+        - Sedang
+        - Rendah
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      description: Tanggal, jam, dan zona waktu
+      placeholder: 2026-06-17 16:00 WITA
+    validations:
+      required: true
+  - type: textarea
+    id: sumber
+    attributes:
+      label: Sumber Data / Referensi
+      description: Dataset, dokumen, atau tautan. Tulis "Belum ada" kalau memang belum ada.
+    validations:
+      required: true
+  - type: input
+    id: requester
+    attributes:
+      label: Requester
+      description: Pihak yang meminta tugas (jabatan atau unit)
+      placeholder: Koordinator Operasi
+    validations:
+      required: true
